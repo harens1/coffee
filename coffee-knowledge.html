@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about coffee - cultivation, history, types, benefits, diseases, and farming practices in Nepal.">
+    <title>कफीको ज्ञान (Coffee Knowledge) - H-Coffee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .knowledge-hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1600') center/cover;
+            padding: 150px 0 100px;
+            color: white;
+            text-align: center;
+        }
+        .knowledge-nav {
+            background: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 70px;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .knowledge-nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        .knowledge-nav a {
+            color: #6F4E37;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        .knowledge-nav a:hover {
+            background: #F5E6D3;
+            transform: translateY(-2px);
+        }
+        .content-section {
+            padding: 80px 0;
+        }
+        .content-section:nth-child(even) {
+            background: #F5E6D3;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .content-image {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .content-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .info-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .info-box h4 {
+            color: #6F4E37;
+            margin-bottom: 15px;
+        }
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #6F4E37;
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background: #2E7D32;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #6F4E37;
+        }
+        .types-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .type-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .type-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .type-card h3 {
+            color: #6F4E37;
+            margin-bottom: 15px;
+        }
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .benefit-item {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #2E7D32;
+        }
+        .benefit-item i {
+            font-size: 2rem;
+            color: #2E7D32;
+            margin-bottom: 10px;
+        }
+        .disease-card {
+            background: #fff3cd;
+            border-left: 4px solid #ff9800;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        .disease-card h4 {
+            color: #ff9800;
+            margin-bottom: 10px;
+        }
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            .knowledge-nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-mountain"></i>
+                        <i class="fas fa-mountain mountain-small"></i>
+                        <i class="fas fa-coffee"></i>
+                        <i class="fas fa-leaf coffee-leaf"></i>
+                    </div>
+                    <span>H-Coffee</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="cafe.html" class="nav-link">Cafe</a></li>
+                    <li><a href="business.html" class="nav-link">Business</a></li>
+                    <li><a href="coffee-knowledge.html" class="nav-link active">Coffee Knowledge</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="knowledge-hero">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 20px;">
+                <i class="fas fa-book-open"></i> कफीको ज्ञान
+            </h1>
+            <p style="font-size: 1.5rem;">Coffee Knowledge - From Seed to Cup</p>
+            <p style="font-size: 1.2rem; margin-top: 20px;">बीउदेखि कपसम्मको यात्रा</p>
+        </div>
+    </section>
+
+    <!-- Quick Navigation -->
+    <nav class="knowledge-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#history"><i class="fas fa-history"></i> इतिहास</a></li>
+                <li><a href="#cultivation"><i class="fas fa-seedling"></i> खेती</a></li>
+                <li><a href="#types"><i class="fas fa-coffee"></i> प्रकार</a></li>
+                <li><a href="#benefits"><i class="fas fa-heart"></i> फाइदा</a></li>
+                <li><a href="#processing"><i class="fas fa-cogs"></i> प्रशोधन</a></li>
+                <li><a href="#diseases"><i class="fas fa-bug"></i> रोग</a></li>
+                <li><a href="#nepal"><i class="fas fa-flag"></i> नेपालमा</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- History Section -->
+    <section id="history" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">कफीको इतिहास (Coffee History)</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="content-grid">
+                <div class="content-image">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="Coffee History">
+                </div>
+                <div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <h4>9th Century - इथियोपिया</h4>
+                            <p>कफीको उत्पत्ति इथियोपियाको Kaffa क्षेत्रमा भएको मानिन्छ। गोठालो Kaldi ले आफ्नो बाख्राहरूलाई कफीको बोट खाएपछि energetic भएको देखे।</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>15th Century - यमन</h4>
+                            <p>अरबमा कफी खेती सुरु भयो। Sufi monks ले रातभर प्रार्थना गर्न कफी पिउन थाले।</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>17th Century - युरोप</h4>
+                            <p>कफी युरोपमा फैलियो। पहिलो coffee house Venice मा खुल्यो (1645)।</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>18th Century - विश्वव्यापी</h4>
+                            <p>कफी खेती दक्षिण अमेरिका, एशिया र अफ्रिकामा फैलियो। ब्राजिल विश्वको सबैभन्दा ठूलो उत्पादक बन्यो।</p>
+                        </div>
+                        <div class="timeline-item">
+                            <h4>1970s - नेपाल</h4>
+                            <p>नेपालमा commercial coffee खेती सुरु भयो। गुल्मी, पाल्पा, स्याङ्जा मुख्य क्षेत्र।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultivation Section -->
+    <section id="cultivation" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">कफी खेती (Coffee Cultivation)</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="content-grid">
+                <div>
+                    <h3 style="color: #6F4E37; margin-bottom: 20px;">उपयुक्त वातावरण</h3>
+                    
+                    <div class="info-box">
+                        <h4><i class="fas fa-thermometer-half"></i> तापक्रम (Temperature)</h4>
+                        <p>15°C - 24°C (Arabica)<br>24°C - 30°C (Robusta)</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-cloud-rain"></i> वर्षा (Rainfall)</h4>
+                        <p>1500-2500 mm वार्षिक वर्षा आवश्यक</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-mountain"></i> उचाइ (Altitude)</h4>
+                        <p>Arabica: 1000-2000m<br>Robusta: 200-800m</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-seedling"></i> माटो (Soil)</h4>
+                        <p>Well-drained, volcanic soil, pH 6-6.5</p>
+                    </div>
+                </div>
+                <div class="content-image">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600" alt="Coffee Plantation">
+                </div>
+            </div>
+
+            <h3 style="color: #6F4E37; margin: 40px 0 20px;">खेती प्रक्रिया (Farming Process)</h3>
+            <div class="types-grid">
+                <div class="type-card">
+                    <i class="fas fa-seedling" style="font-size: 2.5rem; color: #2E7D32;"></i>
+                    <h3>1. रोपण (Planting)</h3>
+                    <p>बीउ वा नर्सरीबाट बिरुवा तयार गरी रोप्ने। छाया आवश्यक।</p>
+                </div>
+                <div class="type-card">
+                    <i class="fas fa-tint" style="font-size: 2.5rem; color: #2196F3;"></i>
+                    <h3>2. हेरचाह (Care)</h3>
+                    <p>नियमित पानी, मल र झार नियन्त्रण। 3-4 वर्षमा फल लाग्न सुरु।</p>
+                </div>
+                <div class="type-card">
+                    <i class="fas fa-apple-alt" style="font-size: 2.5rem; color: #e74c3c;"></i>
+                    <h3>3. फलफूल (Fruiting)</h3>
+                    <p>सेतो फूल आउँछ, त्यसपछि cherry (फल) लाग्छ। रातो भएपछि तयार।</p>
+                </div>
+                <div class="type-card">
+                    <i class="fas fa-hand-holding" style="font-size: 2.5rem; color: #ff9800;"></i>
+                    <h3>4. टिप्ने (Harvesting)</h3>
+                    <p>Hand-picking राम्रो। पाकेको cherry मात्र टिप्ने। वर्षमा 2-3 पटक।</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types Section -->
+    <section id="types" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">कफीका प्रकार (Coffee Types)</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="types-grid">
+                <div class="type-card" style="border-top: 4px solid #6F4E37;">
+                    <h3><i class="fas fa-star"></i> Arabica (अरेबिका)</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> विश्वको 60-70% उत्पादन</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> मीठो र smooth स्वाद</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> कम caffeine (1.2-1.5%)</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> उच्च मूल्य</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> नेपालमा मुख्य</li>
+                    </ul>
+                </div>
+
+                <div class="type-card" style="border-top: 4px solid #8B4513;">
+                    <h3><i class="fas fa-bolt"></i> Robusta (रोबस्टा)</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> विश्वको 30-40% उत्पादन</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> तीतो र strong स्वाद</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> बढी caffeine (2.2-2.7%)</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> सस्तो मूल्य</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> रोग प्रतिरोधी</li>
+                    </ul>
+                </div>
+
+                <div class="type-card" style="border-top: 4px solid #4CAF50;">
+                    <h3><i class="fas fa-leaf"></i> Liberica</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> दुर्लभ प्रकार (2%)</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> ठूलो बीन</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> फरक स्वाद</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> फिलिपिन्स, मलेसिया</li>
+                    </ul>
+                </div>
+
+                <div class="type-card" style="border-top: 4px solid #FF5722;">
+                    <h3><i class="fas fa-gem"></i> Excelsa</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> Liberica को variety</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> फलफूल जस्तो स्वाद</li>
+                        <li><i class="fas fa-check" style="color: #2E7D32;"></i> दक्षिण पूर्व एशिया</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">कफीका फाइदा (Coffee Benefits)</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <i class="fas fa-brain"></i>
+                    <h4>मानसिक सतर्कता</h4>
+                    <p>Caffeine ले brain function सुधार गर्छ, focus र concentration बढाउँछ।</p>
+                </div>
+
+                <div class="benefit-item">
+                    <i class="fas fa-running"></i>
+                    <h4>शारीरिक प्रदर्शन</h4>
+                    <p>Exercise अघि कफीले performance 11-12% सुधार गर्छ।</p>
+                </div>
+
+                <div class="benefit-item">
+                    <i class="fas fa-weight"></i>
+                    <h4>तौल घटाउन</h4>
+                    <p>Metabolism बढाउँछ र fat burning मा मद्दत गर्छ।</p>
+                </div>
+
+                <div class="benefit-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Antioxidants</h4>
+                    <p>शरीरलाई free radicals बाट बचाउँछ।</p>
+                </div>
+
+                <div class="benefit-item">
+                    <i class="fas fa-heartbeat"></i>
+                    <h4>हृदय स्वास्थ्य</h4>
+                    <p>Moderate consumption ले heart disease risk कम गर्छ।</p>
+                </div>
+
+                <div class="benefit-item">
+                    <i class="fas fa-smile"></i>
+                    <h4>Depression कम</h4>
+                    <p>Depression र suicide risk कम गर्न मद्दत गर्छ।</p>
+                </div>
+            </div>
+
+            <div class="info-box" style="margin-top: 40px; background: #fff3cd; border-left: 4px solid #ff9800;">
+                <h4><i class="fas fa-exclamation-triangle"></i> सावधानी</h4>
+                <ul>
+                    <li>दिनमा 3-4 cups भन्दा बढी नपिउनुहोस्</li>
+                    <li>गर्भवती महिलाले सीमित मात्रामा पिउनुपर्छ</li>
+                    <li>High blood pressure भएमा doctor सँग सल्लाह लिनुहोस्</li>
+                    <li>बेलुका पिउँदा निद्रामा असर पर्न सक्छ</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Processing Section -->
+    <section id="processing" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">कफी प्रशोधन (Coffee Processing)</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 40px;">
+                Cherry बाट bean सम्मको यात्रा
+            </p>
+
+            <div class="types-grid">
+                <div class="type-card">
+                    <i class="fas fa-sun" style="font-size: 2.5rem; color: #ff9800;"></i>
+                    <h3>1. Dry/Natural Method</h3>
+                    <p><strong>प्रक्रिया:</strong> Cherry लाई सिधै घाममा सुकाइन्छ (2-4 हप्ता)</p>
+                    <p><strong>स्वाद:</strong> फलफूल जस्तो, मीठो, heavy body</p>
+                    <p><strong>प्रयोग:</strong> इथियोपिया, ब्राजिल, यमन</p>
+                </div>
+
+                <div class="type-card">
+                    <i class="fas fa-tint" style="font-size: 2.5rem; color: #2196F3;"></i>
+                    <h3>2. Wet/Washed Method</h3>
+                    <p><strong>प्रक्रिया:</strong> पानीमा धोएर pulp हटाइन्छ, fermentation गरिन्छ</p>
+                    <p><strong>स्वाद:</strong> Clean, bright, acidic</p>
+                    <p><strong>प्रयोग:</strong> नेपाल, कोलम्बिया, केन्या</p>
+                </div>
+
+                <div class="type-card">
+                    <i class="fas fa-blender" style="font-size: 2.5rem; color: #4CAF50;"></i>
+                    <h3>3. Honey/Pulped Natural</h3>
+                    <p><strong>प्रक्रिया:</strong> केही mucilage राखेर सुकाइन्छ</p>
+                    <p><strong>स्वाद:</strong> Balanced, मीठो र acidic दुवै</p>
+                    <p><strong>प्रयोग:</strong> कोस्टा रिका, एल साल्भाडोर</p>
+                </div>
+
+                <div class="type-card">
+                    <i class="fas fa-cog" style="font-size: 2.5rem; color: #9C27B0;"></i>
+                    <h3>4. Roasting (रोष्टिङ)</h3>
+                    <p><strong>Light Roast:</strong> Acidic, फलफूल स्वाद</p>
+                    <p><strong>Medium Roast:</strong> Balanced, caramel स्वाद</p>
+                    <p><strong>Dark Roast:</strong> तीतो, smoky, कम acidity</p>
+                </div>
+            </div>
+
+            <div class="content-grid" style="margin-top: 40px;">
+                <div class="content-image">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" alt="Coffee Processing">
+                </div>
+                <div>
+                    <h3 style="color: #6F4E37;">Processing Steps</h3>
+                    <div class="info-box">
+                        <h4>1. Harvesting</h4>
+                        <p>रातो cherry मात्र टिप्ने</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>2. Depulping</h4>
+                        <p>बाहिरी छाला हटाउने</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>3. Fermentation</h4>
+                        <p>12-48 घण्टा पानीमा राख्ने</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>4. Drying</h4>
+                        <p>10-12% moisture सम्म सुकाउने</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>5. Hulling & Sorting</h4>
+                        <p>Parchment हटाएर grade अनुसार छान्ने</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diseases Section -->
+    <section id="diseases" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">कफीका रोग र समाधान (Coffee Diseases)</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="disease-card">
+                <h4><i class="fas fa-bug"></i> 1. Coffee Leaf Rust (Hemileia vastatrix)</h4>
+                <p><strong>लक्षण:</strong> पातमा सुन्तला-पहेंलो दाग, पात झर्ने</p>
+                <p><strong>असर:</strong> उत्पादन 50% सम्म घट्न सक्छ</p>
+                <p><strong>रोकथाम:</strong></p>
+                <ul>
+                    <li>Resistant varieties रोप्ने</li>
+                    <li>Fungicide spray (Copper-based)</li>
+                    <li>छाया र spacing राम्रो राख्ने</li>
+                    <li>संक्रमित पात हटाउने</li>
+                </ul>
+            </div>
+
+            <div class="disease-card">
+                <h4><i class="fas fa-virus"></i> 2. Coffee Berry Disease (CBD)</h4>
+                <p><strong>लक्षण:</strong> फलमा कालो दाग, सड्ने</p>
+                <p><strong>असर:</strong> फल नष्ट हुन्छ</p>
+                <p><strong>रोकथाम:</strong></p>
+                <ul>
+                    <li>Fungicide spray (Copper oxychloride)</li>
+                    <li>संक्रमित फल तुरुन्त हटाउने</li>
+                    <li>वर्षा पछि spray गर्ने</li>
+                </ul>
+            </div>
+
+            <div class="disease-card">
+                <h4><i class="fas fa-spider"></i> 3. Coffee Borer Beetle (Hypothenemus hampei)</h4>
+                <p><strong>लक्षण:</strong> फलमा प्वाल, कीरा भित्र पस्ने</p>
+                <p><strong>असर:</strong> Bean quality खराब हुन्छ</p>
+                <p><strong>रोकथाम:</strong></p>
+                <ul>
+                    <li>Pheromone traps प्रयोग</li>
+                    <li>समयमा harvest गर्ने</li>
+                    <li>जमिनमा झरेको फल सफा गर्ने</li>
+                    <li>Biological control (Beauveria bassiana fungus)</li>
+                </ul>
+            </div>
+
+            <div class="disease-card">
+                <h4><i class="fas fa-leaf"></i> 4. Root Rot (Fusarium, Phytophthora)</h4>
+                <p><strong>लक्षण:</strong> बिरुवा सुक्ने, जरा कालो हुने</p>
+                <p><strong>असर:</strong> बिरुवा मर्न सक्छ</p>
+                <p><strong>रोकथाम:</strong></p>
+                <ul>
+                    <li>राम्रो drainage</li>
+                    <li>बढी पानी नदिने</li>
+                    <li>Healthy seedlings रोप्ने</li>
+                    <li>Organic matter थप्ने</li>
+                </ul>
+            </div>
+
+            <div class="disease-card">
+                <h4><i class="fas fa-circle"></i> 5. Brown Eye Spot (Cercospora coffeicola)</h4>
+                <p><strong>लक्षण:</strong> पातमा खैरो गोलो दाग</p>
+                <p><strong>रोकथाम:</strong></p>
+                <ul>
+                    <li>Copper-based fungicide</li>
+                    <li>संक्रमित पात हटाउने</li>
+                    <li>हावा circulation राम्रो राख्ने</li>
+                </ul>
+            </div>
+
+            <div class="info-box" style="margin-top: 30px; background: #e8f5e9; border-left: 4px solid #4CAF50;">
+                <h4><i class="fas fa-leaf"></i> Organic रोकथाम</h4>
+                <ul>
+                    <li><strong>Neem oil:</strong> कीरा नियन्त्रण</li>
+                    <li><strong>Compost tea:</strong> रोग प्रतिरोधक क्षमता बढाउने</li>
+                    <li><strong>Mulching:</strong> माटोको स्वास्थ्य सुधार</li>
+                    <li><strong>Companion planting:</strong> Shade trees (Banana, Jackfruit)</li>
+                    <li><strong>Biological control:</strong> Natural predators प्रयोग</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nepal Section -->
+    <section id="nepal" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">नेपालमा कफी (Coffee in Nepal)</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="content-grid">
+                <div>
+                    <h3 style="color: #6F4E37; margin-bottom: 20px;">नेपाली कफीको विशेषता</h3>
+                    
+                    <div class="info-box">
+                        <h4><i class="fas fa-mountain"></i> हिमालयन कफी</h4>
+                        <p>नेपालको कफी हिमालयको फेदीमा 1000-2000 मिटर उचाइमा उत्पादन हुन्छ। यसले unique स्वाद र quality दिन्छ।</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-star"></i> Specialty Grade</h4>
+                        <p>नेपाली Arabica coffee specialty grade मा पर्छ। अन्तर्राष्ट्रिय बजारमा उच्च मूल्य पाउँछ।</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-leaf"></i> Organic खेती</h4>
+                        <p>धेरै किसानहरूले organic method प्रयोग गर्छन्। Chemical pesticide कम प्रयोग।</p>
+                    </div>
+
+                    <div class="info-box">
+                        <h4><i class="fas fa-hand-holding-heart"></i> Fair Trade</h4>
+                        <p>किसानहरूलाई उचित मूल्य दिने प्रयास। Cooperative मार्फत बिक्री।</p>
+                    </div>
+                </div>
+                <div class="content-image">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600" alt="Nepal Coffee">
+                </div>
+            </div>
+
+            <h3 style="color: #6F4E37; margin: 40px 0 20px;">मुख्य उत्पादन क्षेत्र</h3>
+            <div class="types-grid">
+                <div class="type-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> गुल्मी</h3>
+                    <p>नेपालको सबैभन्दा ठूलो coffee उत्पादन क्षेत्र। उत्कृष्ट quality Arabica।</p>
+                </div>
+                <div class="type-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> पाल्पा</h3>
+                    <p>Tansen क्षेत्रमा राम्रो coffee खेती। Cooperative मार्फत export।</p>
+                </div>
+                <div class="type-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> स्याङ्जा</h3>
+                    <p>बढ्दो coffee उत्पादन। नयाँ किसानहरू सामेल।</p>
+                </div>
+                <div class="type-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> काभ्रे, सिन्धुपाल्चोक</h3>
+                    <p>पूर्वी नेपालमा coffee खेती विस्तार। राम्रो सम्भावना।</p>
+                </div>
+            </div>
+
+            <div class="info-box" style="margin-top: 40px;">
+                <h4><i class="fas fa-chart-line"></i> नेपाली कफी उद्योग</h4>
+                <div class="content-grid">
+                    <div>
+                        <ul>
+                            <li><strong>वार्षिक उत्पादन:</strong> 400-500 टन</li>
+                            <li><strong>खेती क्षेत्र:</strong> 2000+ हेक्टर</li>
+                            <li><strong>किसान परिवार:</strong> 25,000+</li>
+                            <li><strong>मुख्य variety:</strong> Arabica (95%)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul>
+                            <li><strong>Export बजार:</strong> जापान, दक्षिण कोरिया, USA, युरोप</li>
+                            <li><strong>Processing:</strong> Wet method (washed)</li>
+                            <li><strong>Harvest season:</strong> नोभेम्बर-फेब्रुअरी</li>
+                            <li><strong>सरकारी समर्थन:</strong> NTCDB, cooperatives</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box" style="background: #e3f2fd; border-left: 4px solid #2196F3;">
+                <h4><i class="fas fa-lightbulb"></i> किसानहरूका लागि सुझाव</h4>
+                <ul>
+                    <li>Quality मा ध्यान दिनुहोस् - Specialty grade को लागि प्रयास गर्नुहोस्</li>
+                    <li>Cooperative मा सामेल हुनुहोस् - राम्रो मूल्य पाउन सकिन्छ</li>
+                    <li>Organic certification लिनुहोस् - premium price मिल्छ</li>
+                    <li>Processing मा सफाइ राख्नुहोस् - quality बढ्छ</li>
+                    <li>Training program मा भाग लिनुहोस् - नयाँ technique सिक्नुहोस्</li>
+                    <li>Climate change को लागि तयार रहनुहोस् - Shade trees रोप्नुहोस्</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="content-section" style="background: #6F4E37; color: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">थप जानकारीका लागि (External Resources)</h2>
+                <div class="title-underline" style="background: white;"></div>
+            </div>
+
+            <div class="types-grid">
+                <div class="type-card" style="background: rgba(255,255,255,0.1); color: white;">
+                    <i class="fas fa-globe" style="font-size: 2rem; color: #FFD700;"></i>
+                    <h3>International Coffee Organization</h3>
+                    <p>विश्वव्यापी coffee statistics र research</p>
+                    <a href="https://www.ico.org" target="_blank" style="color: #FFD700;">ico.org</a>
+                </div>
+
+                <div class="type-card" style="background: rgba(255,255,255,0.1); color: white;">
+                    <i class="fas fa-book" style="font-size: 2rem; color: #FFD700;"></i>
+                    <h3>Specialty Coffee Association</h3>
+                    <p>Coffee quality standards र training</p>
+                    <a href="https://sca.coffee" target="_blank" style="color: #FFD700;">sca.coffee</a>
+                </div>
+
+                <div class="type-card" style="background: rgba(255,255,255,0.1); color: white;">
+                    <i class="fas fa-flag" style="font-size: 2rem; color: #FFD700;"></i>
+                    <h3>Nepal Tea & Coffee Development Board</h3>
+                    <p>नेपाली coffee उद्योग जानकारी</p>
+                    <a href="https://www.teacoffee.gov.np" target="_blank" style="color: #FFD700;">teacoffee.gov.np</a>
+                </div>
+
+                <div class="type-card" style="background: rgba(255,255,255,0.1); color: white;">
+                    <i class="fas fa-users" style="font-size: 2rem; color: #FFD700;"></i>
+                    <h3>World Coffee Research</h3>
+                    <p>Coffee varieties र disease research</p>
+                    <a href="https://worldcoffeeresearch.org" target="_blank" style="color: #FFD700;">worldcoffeeresearch.org</a>
+                </div>
+
+                <div class="type-card" style="background: rgba(255,255,255,0.1); color: white;">
+                    <i class="fas fa-leaf" style="font-size: 2rem; color: #FFD700;"></i>
+                    <h3>Coffee Research Institute</h3>
+                    <p>खेती techniques र best practices</p>
+                    <a href="https://www.coffeeresearch.org" target="_blank" style="color: #FFD700;">coffeeresearch.org</a>
+                </div>
+
+                <div class="type-card" style="background: rgba(255,255,255,0.1); color: white;">
+                    <i class="fas fa-graduation-cap" style="font-size: 2rem; color: #FFD700;"></i>
+                    <h3>Perfect Daily Grind</h3>
+                    <p>Coffee education र articles</p>
+                    <a href="https://perfectdailygrind.com" target="_blank" style="color: #FFD700;">perfectdailygrind.com</a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px; padding: 30px; background: rgba(255,255,255,0.1); border-radius: 15px;">
+                <h3 style="margin-bottom: 15px;">
+                    <i class="fas fa-phone"></i> H-Coffee मा सम्पर्क गर्नुहोस्
+                </h3>
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">
+                    कफी खेती, खरिद, बिक्री सम्बन्धी जानकारीका लागि
+                </p>
+                <a href="tel:+9779841083883" style="display: inline-block; background: #2E7D32; color: white; padding: 15px 40px; border-radius: 30px; text-decoration: none; font-size: 1.1rem; margin: 10px;">
+                    <i class="fas fa-phone"></i> +977 984-1083883
+                </a>
+                <a href="https://wa.me/9779841083883" target="_blank" style="display: inline-block; background: #25D366; color: white; padding: 15px 40px; border-radius: 30px; text-decoration: none; font-size: 1.1rem; margin: 10px;">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-mountain"></i>
+                            <i class="fas fa-mountain mountain-small"></i>
+                            <i class="fas fa-coffee"></i>
+                            <i class="fas fa-leaf coffee-leaf"></i>
+                        </div>
+                        <span>H-Coffee</span>
+                    </div>
+                    <p>कफीको पारखीहरूको लागि उत्कृष्ट स्वाद</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="cafe.html">Cafe Menu</a></li>
+                        <li><a href="business.html">Business</a></li>
+                        <li><a href="coffee-knowledge.html">Coffee Knowledge</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>सम्पर्क (Contact)</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> गुर्जुधारा, काठमाडौं</p>
+                    <p><i class="fas fa-phone"></i> +977 984-1083883</p>
+                    <p><i class="fas fa-envelope"></i> info@hcoffee.com.np</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>खुल्ने समय (Hours)</h3>
+                    <p>आइतबार - शुक्रबार: 7:00 AM - 8:00 PM</p>
+                    <p>शनिबार: 8:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 H-Coffee. All rights reserved. | Made with <i class="fas fa-heart" style="color: #e74c3c;"></i> in Nepal</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

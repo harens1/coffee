@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nepali Font Test - H-Coffee</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            padding: 40px;
+            background: linear-gradient(135deg, #F5E6D3 0%, #fff 100%);
+        }
+        .test-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .test-section {
+            margin-bottom: 40px;
+            padding: 30px;
+            background: #F5E6D3;
+            border-radius: 10px;
+            border-left: 5px solid #6F4E37;
+        }
+        .test-section h2 {
+            color: #6F4E37;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+        .test-section p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        .font-name {
+            background: #2E7D32;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .old-font {
+            background: #ffebee;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .new-font {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+        .label {
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+        .old-label { color: #c62828; }
+        .new-label { color: #2e7d32; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1 style="text-align: center; color: #6F4E37; margin-bottom: 10px;">
+            🎨 नेपाली फन्ट परीक्षण
+        </h1>
+        <p style="text-align: center; color: #757575; margin-bottom: 40px;">
+            Nepali Font Improvement Test - H-Coffee Website
+        </p>
+
+        <!-- Heading Test -->
+        <div class="test-section">
+            <span class="font-name">Noto Sans Devanagari - Bold 700</span>
+            <h2>शीर्षक परीक्षण (Heading Test)</h2>
+            <h1 style="font-size: 3rem; color: #6F4E37;">H-Coffee - कफीको पारखीहरूको लागि उत्कृष्ट स्वाद</h1>
+            <h2 style="color: #2E7D32;">गुर्जुधारा, काठमाडौंमा स्थित उत्कृष्ट कफी पसल</h2>
+            <h3>हाम्रो कथा - गुणस्तरीय कफी बीन्सको लागि जोश</h3>
+        </div>
+
+        <!-- Paragraph Test -->
+        <div class="test-section">
+            <span class="font-name">Noto Sans Devanagari - Regular 400</span>
+            <h2>अनुच्छेद परीक्षण (Paragraph Test)</h2>
+            <p>
+                Welcome to H-Coffee, where every cup tells a story. गुर्जुधारा, काठमाडौंमा स्थित हाम्रो कफी पसल उत्कृष्ट कफीको लागि समर्पित छ। Founded with a passion for exceptional coffee, we source the finest beans from sustainable farms and roast them to perfection.
+            </p>
+            <p>
+                नेपालको कफी हिमालयको फेदीमा १०००-२००० मिटर उचाइमा उत्पादन हुन्छ। यसले unique स्वाद र quality दिन्छ। नेपाली Arabica coffee specialty grade मा पर्छ र अन्तर्राष्ट्रिय बजारमा उच्च मूल्य पाउँछ।
+            </p>
+        </div>
+
+        <!-- Menu Items Test -->
+        <div class="test-section">
+            <span class="font-name">Noto Sans Devanagari - Medium 500</span>
+            <h2>मेनु आइटम परीक्षण (Menu Items Test)</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div style="background: white; padding: 15px; border-radius: 8px;">
+                    <h3 style="color: #6F4E37;">☕ एस्प्रेसो (Espresso)</h3>
+                    <p>Rich and bold coffee shot</p>
+                    <p style="color: #2E7D32; font-weight: 600;">रु. १२०</p>
+                </div>
+                <div style="background: white; padding: 15px; border-radius: 8px;">
+                    <h3 style="color: #6F4E37;">🥐 क्रोइसेन्ट (Croissant)</h3>
+                    <p>Buttery and flaky pastry</p>
+                    <p style="color: #2E7D32; font-weight: 600;">रु. १५०</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Numbers and Mixed Text -->
+        <div class="test-section">
+            <span class="font-name">Noto Sans Devanagari - Mixed Content</span>
+            <h2>संख्या र मिश्रित पाठ (Numbers & Mixed Text)</h2>
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin-bottom: 10px;">📞 सम्पर्क: +९७७ ९८४-१०८३८८३</li>
+                <li style="margin-bottom: 10px;">📍 ठेगाना: गुर्जुधारा, काठमाडौं</li>
+                <li style="margin-bottom: 10px;">⏰ समय: आइतबार - शुक्रबार: ७:०० AM - ८:०० PM</li>
+                <li style="margin-bottom: 10px;">💰 मूल्य: रु. १२० - रु. ४५०</li>
+                <li style="margin-bottom: 10px;">📦 होलसेल: २५० ग्राम, ५०० ग्राम, १ किलो</li>
+            </ul>
+        </div>
+
+        <!-- Before/After Comparison -->
+        <div class="test-section">
+            <h2>पहिले र पछि तुलना (Before & After Comparison)</h2>
+            <div class="comparison">
+                <div class="old-font">
+                    <div class="label old-label">❌ पुरानो फन्ट (Old Font)</div>
+                    <h3>H-Coffee</h3>
+                    <p>कफीको पारखीहरूको लागि उत्कृष्ट स्वाद</p>
+                    <p>गुर्जुधारा, काठमाडौंमा स्थित</p>
+                    <p style="font-size: 0.9rem; color: #666;">Font: Segoe UI (Not optimized for Nepali)</p>
+                </div>
+                <div class="new-font">
+                    <div class="label new-label">✅ नयाँ फन्ट (New Font)</div>
+                    <h3>H-Coffee</h3>
+                    <p>कफीको पारखीहरूको लागि उत्कृष्ट स्वाद</p>
+                    <p>गुर्जुधारा, काठमाडौंमा स्थित</p>
+                    <p style="font-size: 0.9rem; color: #666;">Font: Noto Sans Devanagari (Optimized!)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Long Text Test -->
+        <div class="test-section">
+            <span class="font-name">Noto Sans Devanagari - Long Text Readability</span>
+            <h2>लामो पाठ पठनीयता परीक्षण (Long Text Readability)</h2>
+            <p style="text-align: justify;">
+                कफीको उत्पत्ति इथियोपियाको Kaffa क्षेत्रमा भएको मानिन्छ। गोठालो Kaldi ले आफ्नो बाख्राहरूलाई कफीको बोट खाएपछि energetic भएको देखे। त्यसपछि कफी अरबमा फैलियो र Sufi monks ले रातभर प्रार्थना गर्न कफी पिउन थाले। १७ औं शताब्दीमा कफी युरोपमा फैलियो र पहिलो coffee house Venice मा खुल्यो। नेपालमा commercial coffee खेती १९७० को दशकमा सुरु भयो। गुल्मी, पाल्पा, स्याङ्जा मुख्य उत्पादन क्षेत्र हुन्। नेपाली Arabica coffee specialty grade मा पर्छ र अन्तर्राष्ट्रिय बजारमा उच्च मूल्य पाउँछ।
+            </p>
+        </div>
+
+        <!-- Button Test -->
+        <div class="test-section">
+            <span class="font-name">Noto Sans Devanagari - Buttons</span>
+            <h2>बटन परीक्षण (Button Test)</h2>
+            <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                <button class="btn btn-primary">अर्डर गर्नुहोस्</button>
+                <button class="btn btn-secondary" style="color: #6F4E37; border-color: #6F4E37;">सम्पर्क गर्नुहोस्</button>
+                <a href="#" class="btn btn-primary">होलसेल अर्डर</a>
+                <a href="#" class="btn btn-secondary" style="color: #6F4E37; border-color: #6F4E37;">थप जान्नुहोस्</a>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div style="background: linear-gradient(135deg, #2E7D32, #1B5E20); color: white; padding: 30px; border-radius: 10px; text-align: center;">
+            <h2 style="color: white; margin-bottom: 15px;">✅ फन्ट सुधार सम्पन्न!</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 10px;">
+                Noto Sans Devanagari font ले नेपाली पाठलाई अझ स्पष्ट र सुन्दर बनाउँछ
+            </p>
+            <p style="font-size: 1rem; opacity: 0.9;">
+                Font Improvements: Better readability, proper Devanagari rendering, optimized spacing
+            </p>
+        </div>
+
+        <!-- Back Button -->
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="index.html" class="btn btn-primary" style="font-size: 1.1rem;">
+                🏠 मुख्य पेजमा फर्कनुहोस्
+            </a>
+        </div>
+    </div>
+</body>
+</html>

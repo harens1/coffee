@@ -1,0 +1,216 @@
+═══════════════════════════════════════════════════════════════
+           H-COFFEE WEBSITE - संरचना (STRUCTURE)
+═══════════════════════════════════════════════════════════════
+
+                    🏠 index.html
+                  (Landing Page - शुरुको पेज)
+                         |
+        ┌────────────────┼────────────────┐
+        │                │                │
+        ▼                ▼                ▼
+   ☕ cafe.html    💼 business.html   📚 coffee-knowledge.html
+   (पसल पेज)      (व्यवसाय पेज)      (कफीको ज्ञान पेज)
+        │                │                │
+        └────────────────┴────────────────┘
+                         │
+              सबै पेजहरू आपसमा जोडिएका छन्!
+
+═══════════════════════════════════════════════════════════════
+📄 PAGES OVERVIEW:
+═══════════════════════════════════════════════════════════════
+
+1️⃣  index.html - LANDING PAGE
+    ┌─────────────────────────────────────────────┐
+    │  🏔️ H-Coffee Logo                          │
+    │  Welcome to H-Coffee                       │
+    │  कफीको पारखीहरूको लागि उत्कृष्ट स्वाद      │
+    │                                            │
+    │  ┌──────────┐  ┌──────────┐  ┌──────────┐ │
+    │  │ ☕ पसल  │  │ 💼 व्यवसाय│  │ 📚 ज्ञान │ │
+    │  │  Cafe   │  │ Business │  │Knowledge │ │
+    │  └──────────┘  └──────────┘  └──────────┘ │
+    └─────────────────────────────────────────────┘
+
+2️⃣  cafe.html - CAFE PAGE
+    ┌─────────────────────────────────────────────┐
+    │  Navigation: Home | About | Menu | Gallery │
+    │             Contact | 📖 Coffee Knowledge   │
+    │             💼 For Business                 │
+    │  ─────────────────────────────────────────  │
+    │  • Hero Section                            │
+    │  • About Us                                │
+    │  • Menu (Coffee, Tea, Bakery, Products)    │
+    │  • Delivery Options                        │
+    │  • Gallery                                 │
+    │  • Testimonials                            │
+    │  • Contact Form + Map                      │
+    │  • Footer                                  │
+    └─────────────────────────────────────────────┘
+
+3️⃣  business.html - BUSINESS PAGE
+    ┌─────────────────────────────────────────────┐
+    │  Navigation: Wholesale | Raw Beans |       │
+    │             हामी किन्छौं | Contact |        │
+    │             📖 Coffee Knowledge |           │
+    │             ☕ Visit Cafe                   │
+    │  ─────────────────────────────────────────  │
+    │  • Wholesale Packets (250g, 500g, 1kg)     │
+    │  • Bulk Orders (5kg+, 10kg+, 25kg+)        │
+    │  • Raw Green Beans (Arabica, Robusta)      │
+    │  • Custom Roasting Service                 │
+    │  • हामी तपाईंबाट कफी किन्छौं (Seller Form) │
+    │  • Contact Information                     │
+    │  • Footer                                  │
+    └─────────────────────────────────────────────┘
+
+4️⃣  coffee-knowledge.html - KNOWLEDGE PAGE ✨ नयाँ!
+    ┌─────────────────────────────────────────────┐
+    │  Navigation: Home | Cafe | Business |      │
+    │             Coffee Knowledge (Active)      │
+    │  ─────────────────────────────────────────  │
+    │  Quick Nav: इतिहास | खेती | प्रकार |      │
+    │            फाइदा | प्रशोधन | रोग | नेपालमा │
+    │  ─────────────────────────────────────────  │
+    │  📜 इतिहास (History)                       │
+    │     - 9th century Ethiopia                 │
+    │     - 15th century Yemen                   │
+    │     - 17th century Europe                  │
+    │     - 1970s Nepal                          │
+    │                                            │
+    │  🌱 खेती (Cultivation)                     │
+    │     - Temperature, Rainfall, Altitude      │
+    │     - Soil Requirements                    │
+    │     - Planting, Care, Harvesting           │
+    │                                            │
+    │  ☕ प्रकार (Types)                          │
+    │     - Arabica (60-70%)                     │
+    │     - Robusta (30-40%)                     │
+    │     - Liberica, Excelsa                    │
+    │                                            │
+    │  💚 फाइदा (Benefits)                       │
+    │     - Mental Alertness                     │
+    │     - Physical Performance                 │
+    │     - Weight Loss, Antioxidants            │
+    │     - Heart Health, Depression             │
+    │                                            │
+    │  ⚙️ प्रशोधन (Processing)                   │
+    │     - Dry/Natural Method                   │
+    │     - Wet/Washed Method                    │
+    │     - Honey/Pulped Natural                 │
+    │     - Roasting (Light, Medium, Dark)       │
+    │                                            │
+    │  🐛 रोग (Diseases)                         │
+    │     - Coffee Leaf Rust                     │
+    │     - Coffee Berry Disease                 │
+    │     - Coffee Borer Beetle                  │
+    │     - Root Rot, Brown Eye Spot             │
+    │     - Organic Prevention Methods           │
+    │                                            │
+    │  🇳🇵 नेपालमा (Nepal)                        │
+    │     - Himalayan Coffee Features            │
+    │     - Main Production Areas                │
+    │     - Industry Statistics                  │
+    │     - Tips for Farmers                     │
+    │                                            │
+    │  🌐 External Resources                     │
+    │     - ICO, SCA, NTCDB, WCR links          │
+    │                                            │
+    │  📞 Contact Section                        │
+    │  📄 Footer                                 │
+    └─────────────────────────────────────────────┘
+
+5️⃣  admin-sellers.html - ADMIN DASHBOARD
+    ┌─────────────────────────────────────────────┐
+    │  🔒 Password Protected (abcd@3)            │
+    │  ─────────────────────────────────────────  │
+    │  • Statistics Dashboard                    │
+    │  • Seller Submissions Table                │
+    │  • Contact via WhatsApp                    │
+    │  • Delete Submissions                      │
+    └─────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+🔗 NAVIGATION LINKS:
+═══════════════════════════════════════════════════════════════
+
+FROM index.html:
+  → cafe.html (पसल card)
+  → business.html (व्यवसाय card)
+  → coffee-knowledge.html (ज्ञान card) ✨ नयाँ!
+
+FROM cafe.html:
+  → #home, #about, #menu, #delivery, #gallery, #contact
+  → coffee-knowledge.html (📖 Coffee Knowledge) ✨ नयाँ!
+  → business.html (💼 For Business)
+
+FROM business.html:
+  → #wholesale, #raw-beans, #we-buy, #contact
+  → coffee-knowledge.html (📖 Coffee Knowledge) ✨ नयाँ!
+  → cafe.html (☕ Visit Cafe)
+
+FROM coffee-knowledge.html:
+  → index.html (Home)
+  → cafe.html (Cafe)
+  → business.html (Business)
+  → #history, #cultivation, #types, #benefits
+  → #processing, #diseases, #nepal (Quick Nav)
+
+═══════════════════════════════════════════════════════════════
+📱 RESPONSIVE DESIGN:
+═══════════════════════════════════════════════════════════════
+
+✅ Desktop (1024px+)    - Full layout with all features
+✅ Tablet (768-1024px)  - Optimized grid layouts
+✅ Mobile (< 768px)     - Single column, hamburger menu
+✅ iPhone/iOS           - 16px fonts (prevents zoom)
+✅ Touch Devices        - 48px touch targets
+
+═══════════════════════════════════════════════════════════════
+🎨 FEATURES:
+═══════════════════════════════════════════════════════════════
+
+✅ Bilingual (Nepali + English)
+✅ Smooth animations (fadeIn, slideIn, float, pulse)
+✅ Hover effects (card lift, button ripple, icon rotation)
+✅ Sticky navigation
+✅ WhatsApp integration
+✅ Google Maps embed
+✅ Contact forms
+✅ Image galleries
+✅ Testimonials
+✅ Admin dashboard with localStorage
+✅ Password protection
+✅ Mobile-first design
+✅ Accessibility features
+
+═══════════════════════════════════════════════════════════════
+📂 FILES:
+═══════════════════════════════════════════════════════════════
+
+HTML Files:
+  • index.html              - Landing page
+  • cafe.html               - Cafe/retail page
+  • business.html           - B2B page
+  • coffee-knowledge.html   - Educational page ✨
+  • admin-sellers.html      - Admin dashboard
+
+CSS/JS:
+  • styles.css              - All styling
+  • script.js               - JavaScript functions
+
+Documentation:
+  • README.md               - Project documentation
+  • FEATURES.md             - Features list
+  • कसरी-हेर्ने.txt         - How to view guide
+  • WEBSITE-STRUCTURE.txt   - This file
+
+═══════════════════════════════════════════════════════════════
+🚀 HOW TO START:
+═══════════════════════════════════════════════════════════════
+
+1. Double-click "index.html"
+2. Website opens in your browser
+3. Click on any card to explore
+4. All pages are interconnected!
+
+═══════════════════════════════════════════════════════════════

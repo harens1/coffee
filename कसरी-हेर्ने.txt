@@ -1,0 +1,147 @@
+═══════════════════════════════════════════════════════════════
+    H-COFFEE WEBSITE - कसरी हेर्ने (HOW TO VIEW)
+═══════════════════════════════════════════════════════════════
+
+✅ सबै पेजहरू अब आपसमा जोडिएका छन्!
+
+📂 तपाईंको फोल्डरमा यी फाइलहरू छन्:
+   • index.html          - मुख्य landing page (शुरुको पेज)
+   • cafe.html           - Cafe/पसल पेज
+   • business.html       - Business/व्यवसाय पेज
+   • coffee-knowledge.html - कफीको ज्ञान पेज (नयाँ!)
+   • admin-sellers.html  - Admin dashboard
+   • styles.css          - सबै styling
+   • script.js           - JavaScript functions
+
+═══════════════════════════════════════════════════════════════
+📖 कसरी हेर्ने (3 तरिका):
+═══════════════════════════════════════════════════════════════
+
+विधि 1: सिधै फाइल खोल्ने (सबैभन्दा सजिलो)
+─────────────────────────────────────────────────────
+1. आफ्नो फोल्डरमा जानुहोस्
+2. "index.html" फाइलमा डबल क्लिक गर्नुहोस्
+3. तपाईंको browser मा website खुल्नेछ
+4. त्यहाँबाट तीनवटा options देखिनेछ:
+   • पसल (Cafe) - cafe.html खुल्छ
+   • व्यवसाय (Business) - business.html खुल्छ
+   • कफीको ज्ञान (Knowledge) - coffee-knowledge.html खुल्छ ✨ नयाँ!
+
+
+विधि 2: Browser बाट खोल्ने
+─────────────────────────────────────────────────────
+1. आफ्नो browser खोल्नुहोस् (Chrome, Firefox, Edge, etc.)
+2. Ctrl+O (Windows) वा Cmd+O (Mac) थिच्नुहोस्
+3. "index.html" फाइल select गर्नुहोस्
+4. Open गर्नुहोस्
+
+
+विधि 3: File Explorer बाट drag गर्ने
+─────────────────────────────────────────────────────
+1. आफ्नो browser खोल्नुहोस्
+2. File Explorer बाट "index.html" लाई browser मा drag गर्नुहोस्
+3. Website खुल्नेछ
+
+═══════════════════════════════════════════════════════════════
+🔗 पेजहरू कसरी जोडिएका छन्:
+═══════════════════════════════════════════════════════════════
+
+index.html (शुरुको पेज)
+    ├─→ cafe.html (पसल)
+    │      └─→ Navigation मा: Coffee Knowledge लिङ्क छ ✅
+    │
+    ├─→ business.html (व्यवसाय)
+    │      └─→ Navigation मा: Coffee Knowledge लिङ्क छ ✅
+    │
+    └─→ coffee-knowledge.html (कफीको ज्ञान) ✨ नयाँ!
+           └─→ Navigation मा: Home, Cafe, Business लिङ्क छ ✅
+
+═══════════════════════════════════════════════════════════════
+📱 Coffee Knowledge पेज हेर्ने तरिकाहरू:
+═══════════════════════════════════════════════════════════════
+
+तरिका 1: Landing Page बाट
+   • index.html खोल्नुहोस्
+   • "कफीको ज्ञान (Knowledge)" card मा क्लिक गर्नुहोस्
+
+तरिका 2: Cafe Page बाट
+   • cafe.html खोल्नुहोस्
+   • माथिको navigation मा "📖 Coffee Knowledge" मा क्लिक गर्नुहोस्
+
+तरिका 3: Business Page बाट
+   • business.html खोल्नुहोस्
+   • माथिको navigation मा "📖 Coffee Knowledge" मा क्लिक गर्नुहोस्
+
+तरिका 4: सिधै खोल्ने
+   • "coffee-knowledge.html" फाइलमा डबल क्लिक गर्नुहोस्
+
+═══════════════════════════════════════════════════════════════
+📚 Coffee Knowledge पेजमा के छ:
+═══════════════════════════════════════════════════════════════
+
+✅ इतिहास (History)
+   - 9th century देखि अहिलेसम्मको कफीको यात्रा
+   - नेपालमा 1970s मा कफी खेती सुरु
+
+✅ खेती (Cultivation)
+   - तापक्रम, वर्षा, उचाइ, माटो requirements
+   - रोपण, हेरचाह, फलफूल, टिप्ने process
+
+✅ प्रकार (Types)
+   - Arabica, Robusta, Liberica, Excelsa
+   - प्रत्येकको विशेषता र स्वाद
+
+✅ फाइदा (Benefits)
+   - मानसिक सतर्कता, शारीरिक प्रदर्शन
+   - तौल घटाउन, antioxidants, हृदय स्वास्थ्य
+
+✅ प्रशोधन (Processing)
+   - Dry/Natural, Wet/Washed, Honey methods
+   - Roasting levels (Light, Medium, Dark)
+
+✅ रोग (Diseases)
+   - Coffee Leaf Rust, Berry Disease, Borer Beetle
+   - Root Rot, Brown Eye Spot
+   - Organic रोकथाम विधिहरू
+
+✅ नेपालमा (Nepal)
+   - हिमालयन कफीको विशेषता
+   - गुल्मी, पाल्पा, स्याङ्जा उत्पादन क्षेत्र
+   - नेपाली कफी उद्योग statistics
+   - किसानहरूका लागि सुझाव
+
+✅ External Resources
+   - International Coffee Organization
+   - Specialty Coffee Association
+   - Nepal Tea & Coffee Development Board
+   - World Coffee Research
+   - र अन्य useful links
+
+═══════════════════════════════════════════════════════════════
+📞 सम्पर्क जानकारी:
+═══════════════════════════════════════════════════════════════
+
+H-Coffee
+📍 गुर्जुधारा, काठमाडौं
+📱 +977 984-1083883
+📧 info@hcoffee.com.np
+💬 WhatsApp: https://wa.me/9779841083883
+
+═══════════════════════════════════════════════════════════════
+✨ विशेषताहरू:
+═══════════════════════════════════════════════════════════════
+
+✅ Mobile-friendly (फोन, ट्याब्लेट, कम्प्युटर सबैमा राम्रो देखिन्छ)
+✅ Bilingual (नेपाली र English दुवै)
+✅ Beautiful animations र hover effects
+✅ Quick navigation menu (sticky)
+✅ Professional images
+✅ Direct contact buttons (Phone, WhatsApp)
+✅ सबै पेजहरू आपसमा जोडिएका
+
+═══════════════════════════════════════════════════════════════
+
+🎉 अब तपाईं website हेर्न सक्नुहुन्छ!
+   index.html फाइलमा डबल क्लिक गर्नुहोस् र enjoy गर्नुहोस्!
+
+═══════════════════════════════════════════════════════════════
